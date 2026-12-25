@@ -1,55 +1,25 @@
 <!doctype html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Perseguição — Animação</title>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perseguição RBLX — Demo</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#101827;color:#fff;font-family:system-ui,sans-serif;min-height:100vh;display:grid;place-items:center;padding:18px}
-main{width:min(960px,100%)}h1{font-size:clamp(1.3rem,4vw,2rem);margin:0 0 8px}p{color:#b9c5d8;margin:0 0 18px}
-.scene{width:100%;aspect-ratio:16/9;background:#a9d8ee;border:3px solid #26354b;border-radius:18px;overflow:hidden;box-shadow:0 20px 60px #0008}
-svg{display:block;width:100%;height:100%}
-#runner{animation:run 4s linear infinite}#chaser{animation:chase 4s linear infinite}
-.legs{transform-box:fill-box;transform-origin:top center;animation:legs .24s ease-in-out infinite alternate}
-.arm{transform-box:fill-box;transform-origin:top center;animation:arms .24s ease-in-out infinite alternate}
-#cloud1{animation:cloud 18s linear infinite}#cloud2{animation:cloud 25s linear infinite}
-@keyframes run{0%{transform:translateX(0)}100%{transform:translateX(360px)}}
-@keyframes chase{0%{transform:translateX(-20px)}100%{transform:translateX(330px)}}
-@keyframes legs{from{transform:rotate(-28deg)}to{transform:rotate(28deg)}}
-@keyframes arms{from{transform:rotate(25deg)}to{transform:rotate(-25deg)}}
-@keyframes cloud{from{transform:translateX(-180px)}to{transform:translateX(900px)}}
-.controls{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}button{border:0;border-radius:999px;padding:11px 18px;background:#f5c451;color:#172033;font-weight:700;font-size:15px}button.secondary{background:#26354b;color:#fff}
-</style>
-</head>
-<body><main>
-<h1>Uma perseguição!</h1><p>Animação 2D criada dentro do repositório — dois personagens correndo em uma rua ensolarada.</p>
-<div class="scene">
-<svg viewBox="0 0 960 540" role="img" aria-label="Um personagem corre na frente e outro corre atrás dele">
-<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#78c6ed"/><stop offset="1" stop-color="#e2f6ff"/></linearGradient></defs>
-<rect width="960" height="540" fill="url(#sky)"/>
-<g id="cloud1" fill="#fff" opacity=".85"><ellipse cx="160" cy="105" rx="65" ry="22"/><circle cx="135" cy="90" r="28"/><circle cx="175" cy="82" r="34"/></g>
-<g id="cloud2" fill="#fff" opacity=".7"><ellipse cx="570" cy="145" rx="60" ry="18"/><circle cx="550" cy="130" r="25"/><circle cx="590" cy="123" r="30"/></g>
-<path d="M0 330 Q180 290 360 330 T720 325 T960 315 V540 H0Z" fill="#8acb83"/>
-<rect y="390" width="960" height="150" fill="#414b5b"/><path d="M0 465H960" stroke="#f8e7a2" stroke-width="8" stroke-dasharray="70 45"/>
-<g fill="#4b9b66"><rect x="70" y="250" width="24" height="140"/><circle cx="82" cy="238" r="54"/><rect x="830" y="240" width="25" height="150"/><circle cx="842" cy="230" r="58"/></g>
-<g id="chaser" transform="translate(90 0)">
-<g transform="translate(0 0)">
-<circle cx="0" cy="300" r="25" fill="#8b5639"/><path d="M-22 294q20-38 48-8" fill="#202938"/>
-<path d="M-10 326L-18 382" stroke="#e95c43" stroke-width="28" stroke-linecap="round"/>
-<g class="arm"><path d="M-8 337L-42 365" stroke="#8b5639" stroke-width="13" stroke-linecap="round"/></g>
-<g class="arm"><path d="M8 337L40 355" stroke="#8b5639" stroke-width="13" stroke-linecap="round"/></g>
-<g class="legs"><path d="M-12 380L-42 420" stroke="#253b69" stroke-width="16" stroke-linecap="round"/></g>
-<g class="legs"><path d="M-4 380L25 420" stroke="#253b69" stroke-width="16" stroke-linecap="round"/></g>
-</g></g>
-<g id="runner" transform="translate(350 0)">
-<circle cx="0" cy="270" r="25" fill="#d49a68"/><path d="M-23 263q18-40 49-8" fill="#202938"/>
-<path d="M-8 296L-15 354" stroke="#f4c542" stroke-width="29" stroke-linecap="round"/>
-<g class="arm"><path d="M-7 307L-39 333" stroke="#d49a68" stroke-width="13" stroke-linecap="round"/></g>
-<g class="arm"><path d="M8 307L42 326" stroke="#d49a68" stroke-width="13" stroke-linecap="round"/></g>
-<g class="legs"><path d="M-12 352L-42 395" stroke="#304d8c" stroke-width="16" stroke-linecap="round"/></g>
-<g class="legs"><path d="M-4 352L28 395" stroke="#304d8c" stroke-width="16" stroke-linecap="round"/></g>
-</g>
-<text x="480" y="65" font-size="30" font-weight="800" text-anchor="middle" fill="#20334a">PEGA! SE CONSEGUIR!</text>
-</svg></div>
-<div class="controls"><button onclick="document.querySelector('svg').pauseAnimations()">Pausar</button><button class="secondary" onclick="document.querySelector('svg').unpauseAnimations()">Continuar</button><button class="secondary" onclick="location.reload()">Recomeçar</button></div>
-</main></body></html>
+*{box-sizing:border-box}body{margin:0;background:#101827;color:white;font:600 16px system-ui;display:grid;place-items:center;min-height:100vh;padding:16px}
+main{width:min(760px,100%)}h1{margin:0 0 8px}.stage{position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:18px;background:linear-gradient(#78c6ed 0 48%,#6eaa75 48% 66%,#414c5d 66%);border:2px solid #34445c}
+.cloud{position:absolute;width:150px;height:45px;border-radius:50%;background:#effaff;top:14%;animation:cloud 10s linear infinite}.cloud:after{content:"";position:absolute;width:80px;height:65px;border-radius:50%;background:#effaff;left:35px;top:-25px}
+.road{position:absolute;top:80%;width:100%;height:4px;background:repeating-linear-gradient(90deg,#f5dfa0 0 55px,transparent 55px 110px)}
+.char{position:absolute;bottom:18%;width:110px;height:270px;animation:bob .22s ease-in-out infinite alternate}
+.runner{left:60%;animation:run 3.8s ease-in-out infinite,bob .22s ease-in-out infinite alternate}.chaser{left:12%;transform:scale(.92);animation:catch 3.8s ease-in-out infinite,bob .22s ease-in-out infinite alternate}
+.head{position:absolute;left:15px;top:0;width:80px;height:82px;border:4px solid #252936;border-radius:8px;background:#d69b70;overflow:hidden}.chaser .head{background:#986044}
+.hair{position:absolute;top:0;left:0;width:100%;height:18px;background:#29232b}
+.eyes{position:absolute;left:8px;top:23px;width:62px;height:31px;background-repeat:no-repeat;background-size:310px 310px;background-position:0 0}
+.mouth{position:absolute;left:24px;top:58px;width:34px;height:18px;background-repeat:no-repeat;background-size:170px 170px;background-position:0 0}
+.torso{position:absolute;top:80px;left:21px;width:68px;height:100px;border:4px solid #252936;border-radius:8px;background:#f1b936}.chaser .torso{background:#c34c3e}
+.arm{position:absolute;top:94px;width:22px;height:88px;border-radius:12px;background:#d69b70;transform-origin:top;animation:arms .22s ease-in-out infinite alternate}.arm.a{left:5px}.arm.b{right:4px;animation-direction:alternate-reverse}
+.leg{position:absolute;top:174px;width:25px;height:84px;border-radius:8px;background:#304c8b;transform-origin:top;animation:legs .22s ease-in-out infinite alternate}.leg.a{left:24px}.leg.b{left:60px;animation-direction:alternate-reverse}
+.chaser .leg,.chaser .arm{background:#986044}.chaser .leg{background:#35415f}
+.banner{position:absolute;top:6%;width:100%;text-align:center;font-size:clamp(16px,4vw,26px);text-shadow:2px 3px #26354b}
+@keyframes bob{to{translate:0 -12px}}@keyframes legs{to{transform:rotate(34deg)}}@keyframes arms{to{transform:rotate(-38deg)}}@keyframes run{0%,100%{left:60%}50%{left:68%}}@keyframes catch{0%,100%{left:12%}50%{left:32%}}@keyframes cloud{from{left:-180px}to{left:110%}}
+</style><main><h1>Perseguição — RBLX Animates</h1><p>Prévia 2D usando os atlas de rosto e recursos originais do kit.</p>
+<div class="stage"><div class="cloud"></div><div class="banner">CORRE! ELE TÁ CHEGANDO!</div><div class="road"></div>
+<div class="char chaser"><div class="head"><div class="hair"></div><div class="eyes" style="background-image:url('../../kit/assets/faces/villain_eyes.png')"></div><div class="mouth" style="background-image:url('../../kit/assets/faces/villain_mouth.png')"></div></div><div class="torso"></div><div class="arm a"></div><div class="arm b"></div><div class="leg a"></div><div class="leg b"></div></div>
+<div class="char runner"><div class="head"><div class="hair"></div><div class="eyes" style="background-image:url('../../kit/assets/faces/hero_eyes.png')"></div><div class="mouth" style="background-image:url('../../kit/assets/faces/hero_mouth.png')"></div></div><div class="torso"></div><div class="arm a"></div><div class="arm b"></div><div class="leg a"></div><div class="leg b"></div></div>
+</div><p>Rostos: <code>kit/assets/faces/hero_*</code> e <code>villain_*</code>. Esta demonstração é 2D e não um render 3D do Blender.</p></main>
